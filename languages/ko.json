@@ -1,8 +1,8 @@
 {
     "combat-tracker-dock": {
-        "configureCarousel": "캐러셀 설정",
+        "configureCarousel": "Carousel 설정",
         "combat-dock": {
-            "title": "전투 추적기 도크",
+            "title": "Combat Tracker Dock",
             "close": "닫기"
         },
         "contextMenu": {
@@ -276,7 +276,7 @@
             }
         },
         "welcome": {
-            "title": "전투 추적기 도크 (한국어)",
+            "title": "Carousel Combat Tracker (한국어)",
             "byAuthor": "원작: theripper93",
             "intro": "<strong>{title} 사용이 처음이라면 <a href=\"{wiki}\">위키</a>에서 빠른 시작 안내와 자료를 확인할 수 있습니다.</strong>",
             "thanks": "지속적인 업데이트와 개발을 후원해 주신 모든 <a href=\"https://www.patreon.com/theripper93\">패트론</a>에게 감사드립니다. 후원 시 <strong>30개 이상의 유료 모듈</strong> 사용 권한과 <strong>우선 지원</strong>이 제공됩니다.",

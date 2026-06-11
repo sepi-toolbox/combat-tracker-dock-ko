@@ -471,7 +471,7 @@ export class CombatDock extends HandlebarsApplication {
             if (roundsElapsed >= duration) {
                 toDelete.push(combatant.id);
                 ChatMessage.create({
-                    speaker: { alias: "전투 추적기 도크" },
+                    speaker: { alias: "Combat Tracker Dock" },
                     content: game.i18n.localize("combat-tracker-dock.add-event.expired").replace("%n", `<strong>${combatant.name}</strong>`),
                     type: CONST.CHAT_MESSAGE_TYPES.OTHER,
                     whisper: [game.user.id],
