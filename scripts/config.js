@@ -7,9 +7,9 @@ export function initConfig() {
         const attributes = TokenDocument.implementation.getTrackedAttributes();
         attributes.bar.forEach(a => a.push("value"));
         const attributeChoices = TokenDocument.implementation.getTrackedAttributeChoices(attributes)
-        attributeChoices.unshift({label: "None", value: ""})
+        attributeChoices.unshift({label: game.i18n.localize(`${MODULE_ID}.none`), value: ""})
         const attributeBarChoices = TokenDocument.implementation.getTrackedAttributeChoices({bar: attributes.bar, value: []})
-        attributeBarChoices.unshift({label: "None", value: ""})
+        attributeBarChoices.unshift({label: game.i18n.localize(`${MODULE_ID}.none`), value: ""})
         const compiled = Handlebars.compile(`<select name="flags.${MODULE_ID}.resource">{{selectOptions options selected=value}}</select>`)
         const compiled2 = Handlebars.compile(`<select name="flags.${MODULE_ID}.portraitResource">{{selectOptions options selected=value}}</select>`)
         const selectResourceHtml = compiled({options: attributeChoices, value: game.settings.get(MODULE_ID, "resource")})

@@ -413,7 +413,7 @@ export function addColorPicker(input, { value, opacity = false } = {}) {
     colorPickerElement.setAttribute("type", "color");
     if (opacity) colorPickerElement.style.maxWidth = "2rem";
 
-    const alphaPickerHtml = `<range-picker min="0" max="1" step="0.01" value="${alpha}" data-tooltip="Alpha" style="min-width: 6rem;"></range-picker>`;
+    const alphaPickerHtml = `<range-picker min="0" max="1" step="0.01" value="${alpha}" data-tooltip="투명도" style="min-width: 6rem;"></range-picker>`;
     const alphaPickerElement = new DOMParser()
         .parseFromString(alphaPickerHtml, "text/html")
         .querySelector("range-picker");

@@ -42,7 +42,7 @@ export function defaultAttributesConfig() {
             {
                 attr: "attributes.spell.dc",
                 icon: "fas fa-hand-holding-magic",
-                units: "Spell DC",
+                units: "주문 DC",
             },
             {
                 attr: "resources.legact.value",
@@ -239,12 +239,12 @@ export function defaultAttributesConfig() {
             {
                 attr: "attributes.spellDC.value",
                 icon: "fas fa-hand-holding-magic",
-                units: "Spell DC",
+                units: "주문 DC",
             },
             {
                 attr: "attributes.shield.hp.value",
                 icon: "fas fa-shield",
-                units: "Shield HP",
+                units: "방패 HP",
             },
         ],
         pf1: [
@@ -261,12 +261,12 @@ export function defaultAttributesConfig() {
             {
                 attr: "attributes.ac.touch.total",
                 icon: "fas fa-shield-slash",
-                units: "Touch AC",
+                units: "접촉 AC",
             },
             {
                 attr: "attributes.ac.flatFooted.total",
                 icon: "fas fa-circle-exclamation",
-                units: "Flat Footed AC",
+                units: "허 찔린 AC",
             },
             {
                 attr: "attributes.cmd.total",
@@ -276,12 +276,12 @@ export function defaultAttributesConfig() {
             {
                 attr: "attributes.cmd.flatFootedTotal",
                 icon: "fas fa-person-circle-exclamation",
-                units: "Flat Footed CMD",
+                units: "허 찔린 CMD",
             },
             {
                 attr: "attributes.sr.total",
                 icon: "fas fa-hand-holding-magic",
-                units: "Spell Resistance",
+                units: "주문 저항",
             },
             {
                 attr: "attributes.speed.land.total",
@@ -520,65 +520,65 @@ export function defaultAttributesConfig() {
             {
                 attr: "hp.value",
                 icon: "fas fa-heart",
-                units: "Hit Points",
+                units: "HP",
             },
             {
                 attr: "details.strain.value",
                 icon: "fas fa-ankh",
-                units: "System Strain",
-            },            
+                units: "시스템 부담",
+            },
             {
                 attr: "aac.value",
                 icon: "fas fa-shield",
-                units: "Armor Class",
+                units: "AC",
             },
             {
                 attr: "movement.base",
                 icon: "fas fa-person-running",
-                units: "ft. Movement",
+                units: "이동(ft)",
             },
             {
                 attr: "saves.evasion.value",
                 icon: "fas fa-bullseye",
-                units: "Evasion Save",
+                units: "회피 내성",
             },
             {
                 attr: "saves.mental.value",
                 icon: "fas fa-brain",
-                units: "Mental Save",                
+                units: "정신 내성",
             },
             {
                 attr: "saves.physical.value",
                 icon: "fas fa-hand-fist",
-                units: "Physical Save",
+                units: "신체 내성",
             },
             {
                 attr: "saves.luck.value",
                 icon: "fas fa-star",
-                units: "Luck Save",
+                units: "행운 내성",
             },
-        ],        
+        ],
         ars: [
             {
                 attr: "attributes.hp.value",
                 icon: "fas fa-heart",
-                units: "Hit Points",
-            },         
+                units: "HP",
+            },
             {
                 attr: "attributes.ac.value",
                 icon: "fas fa-shield",
-                units: "Armor Class",
+                units: "AC",
             },
             {
                 attr: "attributes.movement.value",
                 icon: "fas fa-person-running",
-                units: "Movement",
+                units: "이동",
             },
             {
                 attr: "attributes.thaco.value",
                 icon: "fas fa-swords",
                 units: "THAC0",
-            },            
+            },
         ],                
         lancer: [
             { attr: "hp.value", icon: "mdi mdi-heart-outline", units: "" },
@@ -647,7 +647,7 @@ export function generateDescription(actor) {
                 const classes = Object.values(actor.classes)
                     .map((c) => c.name)
                     .join(" / ");
-                return `Level ${system.details.level} ${classes} (${system.details.race})`;
+                return `레벨 ${system.details.level} ${classes} (${system.details.race})`;
             } else {
                 return null;
             }
@@ -674,40 +674,40 @@ export function generateDescription(actor) {
         case "pirateborg":
             switch (type) {
                 case "character":
-                    const classes = [actor.characterClass?.name || "Character"];
+                    const classes = [actor.characterClass?.name || "캐릭터"];
                     if (actor.characterBaseClass?.name) {
                         classes.push(actor.characterBaseClass.name);
                     }
                     return classes.join(" - ");
                 case "creature":
-                    return "Creature";
+                    return "크리쳐";
                 case "vehicle":
                 case "vehicle_npc":
-                    return "Ship";
+                    return "선박";
                 default:
                     return null;
             }
         case "cyphersystem":
             switch (type) {
                 case "pc":
-                    return "Character";
+                    return "캐릭터";
                 case "npc":
-                    return "Creature";
+                    return "크리쳐";
                 case "companion":
-                    return "Companion";
+                    return "동료";
                 case "community":
-                    return "Community";
+                    return "공동체";
                 case "vehicle":
-                    return "Vehicle";
+                    return "탈것";
                 case "marker":
-                    return "Marker";
+                    return "표지";
                 default:
                     return null;
             }
         case "pf2e":
             switch (type) {
                 case "character":
-                    return `Level ${system.details.level.value} ${system.details.class.name} (${system.details.ancestry.name})`;
+                    return `레벨 ${system.details.level.value} ${system.details.class.name} (${system.details.ancestry.name})`;
                 default:
                     return null;
             }
@@ -802,47 +802,47 @@ export function generateDescription(actor) {
                 case "npc":
                     return "NPC";
                 case "vehicle":
-                    return "Vehicle";
+                    return "탈것";
                 case "ship":
-                    return "Ship";
+                    return "선박";
                 case "drone":
-                    return "Drone";
+                    return "드론";
                 case "mech":
-                    return "Mech";
+                    return "메크";
                 default:
                     return null;
             }
         case "wwn":
             switch (type) {
                 case "Character":
-                    return `Level ${system.details.level} ${system.details.background} ${system.details.class}`;
+                    return `레벨 ${system.details.level} ${system.details.background} ${system.details.class}`;
                 case "Faction":
-                    return "Faction";
+                    return "세력";
                 case "Monster":
-                    return `${system.hp.hd} hit dice Monster`;
+                    return `히트 다이스 ${system.hp.hd} 몬스터`;
                 default:
                     return null;
             }
         case "ars":
             switch (type) {
                 case "character":
-                    return "Player Character";
+                    return "플레이어 캐릭터";
                 case "lootable":
-                    return "Loot";
+                    return "전리품";
                 case "merchant":
-                    return "Merchant";                    
+                    return "상인";
                 case "npc":
-                    return "Non-Player-Character";
+                    return "NPC";
                 default:
                     return null;
-            }            
+            }
         case "lancer":
             return game.lancer.combatTrackerDock?.generateDescription(actor);
         case "shadowdark":
             switch (type) {
                 case "Player":
                 case "NPC":
-                    return `Level: ${system.level.value}`;
+                    return `레벨: ${system.level.value}`;
                 default:
                     return null;
             }

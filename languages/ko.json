@@ -1,0 +1,300 @@
+{
+    "combat-tracker-dock": {
+        "configureCarousel": "캐러셀 설정",
+        "combat-dock": {
+            "title": "전투 추적기 도크",
+            "close": "닫기"
+        },
+        "contextMenu": {
+            "setAsCurrent": "현재 전투원으로 지정"
+        },
+        "combatConfig": {
+            "portraitResource": {
+                "label": "초상화 자원 막대",
+                "hint": "초상화 이미지 위에 오버레이로 표시될 자원 막대입니다. 비활성화하려면 '없음'으로 설정하세요."
+            }
+        },
+        "settings": {
+            "systems": {
+                "crucible": {
+                    "alwaysShowActions": {
+                        "name": "적의 행동력 표시",
+                        "hint": "'시스템 아이콘 표시'가 켜져 있을 때, 권한과 상관없이 플레이어에게도 행동력을 표시합니다. 동료와 적의 총/남은 행동력을 볼 수 있게 됩니다. 집중력 점수는 권한이 없는 플레이어에게는 계속 숨겨집니다."
+                    }
+                }
+            },
+            "integration": "통합 설정",
+            "floatingSize": {
+                "name": "플로팅 크기",
+                "hint": "플로팅 창의 크기입니다. 값이 클수록 창이 커집니다. 가로(도킹) 모드에는 영향을 주지 않습니다."
+            },
+            "portraitSize": {
+                "name": "캐러셀 크기",
+                "hint": "캐러셀 초상화의 최대 크기입니다. 화면에 다 들어가지 않는 경우 초상화 크기는 자동으로 줄어듭니다.",
+                "choices": {
+                    "30px": "아주 작게",
+                    "50px": "작게",
+                    "70px": "보통",
+                    "90px": "크게",
+                    "110px": "아주 크게",
+                    "150px": "매우 크게",
+                    "180px": "최대"
+                }
+            },
+            "lessButtons": {
+                "name": "버튼 간소화",
+                "hint": "전투 추적기의 버튼 수를 줄입니다. 선제 초기화, 설정, 이전 라운드, 다음 라운드 버튼이 숨겨집니다."
+            },
+            "carouselStyle": {
+                "name": "캐러셀 스타일",
+                "hint": "캐러셀에서 초상화가 배치되고 이동하는 방식입니다.\n- 캐러셀 - 가운데: 활성 전투원이 캐러셀 중앙에 위치하고 다른 전투원들이 그 주위를 회전합니다.\n- 캐러셀 - 왼쪽: 활성 전투원이 캐러셀 왼쪽에 위치하고 다른 전투원들이 그 주위를 회전합니다.\n- 캐러셀 없음: 전투원이 항상 선제 순서대로 표시되고, 활성 표시만 이동하며 위치는 고정됩니다.",
+                "choices": {
+                    "centerCarousel": "캐러셀 - 가운데",
+                    "leftCarousel": "캐러셀 - 왼쪽",
+                    "basic": "캐러셀 없음"
+                }
+            },
+            "overflowStyle": {
+                "name": "넘침 처리 방식",
+                "hint": "화면에 다 들어가지 않을 때 캐러셀이 동작하는 방식입니다.",
+                "choices": {
+                    "hidden": "잘라내기",
+                    "scroll": "스크롤",
+                    "autofit": "초상화 축소"
+                }
+            },
+            "portraitAspect": {
+                "name": "초상화 비율",
+                "hint": "초상화의 가로세로 비율입니다. 이미지가 비율에 맞지 않으면 잘려서 표시됩니다.",
+                "choices": {
+                    "square": "정사각형",
+                    "portrait": "세로형",
+                    "long": "길쭉한 세로형"
+                }
+            },
+            "alignment": {
+                "name": "정렬",
+                "hint": "캐러셀의 정렬 방식입니다.",
+                "choices": {
+                    "left": "왼쪽",
+                    "center": "가운데",
+                    "right": "오른쪽"
+                }
+            },
+            "direction": {
+                "name": "위치/방향",
+                "hint": "캐러셀의 방향입니다.",
+                "choices": {
+                    "row": "가로",
+                    "column": "세로",
+                    "rowDocked": "가로 (도킹)",
+                    "rowFloat": "가로 (플로팅)",
+                    "columnFloat": "세로 (플로팅)"
+                }
+            },
+            "roundness": {
+                "name": "모서리 둥글기",
+                "hint": "초상화와 툴팁의 모서리 둥글기입니다.",
+                "choices": {
+                    "sharp": "직각",
+                    "soft": "약간 둥글게",
+                    "round": "둥글게"
+                }
+            },
+            "showDispositionColor": {
+                "name": "성향 색상 표시",
+                "hint": "초상화 하단 테두리에 성향(적/아군/중립) 색상을 표시합니다."
+            },
+            "hideDefeated": {
+                "name": "쓰러진 전투원 숨기기",
+                "hint": "쓰러진 전투원을 캐러셀에서 숨깁니다. 상호작용이 필요한 경우를 위해 기본 전투 추적기에는 계속 표시됩니다."
+            },
+            "showInitiativeOnPortrait": {
+                "name": "초상화에 선제 표시",
+                "hint": "초상화 좌측 상단에 선제 값을 표시합니다. 선제 값은 툴팁에서도 언제든 확인할 수 있습니다."
+            },
+            "portraitImageBorder": {
+                "name": "플레이어 테두리",
+                "hint": "플레이어 캐릭터에게만 표시되는 특별한 테두리 이미지입니다. 비활성화하려면 비워두세요. 직접 만들고 싶다면 기본 이미지의 크기와 비율을 참고하는 것을 권장합니다."
+            },
+            "attributeColor": {
+                "name": "주 능력치 색상",
+                "hint": "캐러셀에서 추적되는 주 능력치의 텍스트와 막대 색상입니다. 유효한 CSS 색상 값을 사용할 수 있습니다 (예: #ff0000, red, rgba(255,0,0,0.5) 등)."
+            },
+            "attributeColor2": {
+                "name": "보조 능력치 색상",
+                "hint": "캐러셀에서 추적되는 보조 능력치의 텍스트와 막대 색상입니다. 유효한 CSS 색상 값을 사용할 수 있습니다 (예: #ff0000, red, rgba(255,0,0,0.5) 등)."
+            },
+            "attributeColorPortrait": {
+                "name": "초상화 자원 색상",
+                "hint": "초상화 위에 오버레이로 표시되는 자원 막대의 색상입니다. 유효한 CSS 색상 값을 사용할 수 있습니다 (예: #ff0000, red, rgba(255,0,0,0.5) 등)."
+            },
+            "barsPlacement": {
+                "name": "막대 배치",
+                "hint": "캐러셀에서 추적되는 능력치 막대의 배치 위치입니다.",
+                "choices": {
+                    "left": "왼쪽",
+                    "right": "오른쪽",
+                    "twinned": "양쪽"
+                }
+            },
+            "attributeVisibility": {
+                "name": "능력치 표시 방식",
+                "hint": "캐러셀에서 추적되는 능력치를 어떻게 표시할지 정합니다.",
+                "choices": {
+                    "text": "텍스트만",
+                    "bars": "막대만",
+                    "both": "텍스트와 막대"
+                }
+            },
+            "playerPlayerPermission": {
+                "name": "플레이어 정보 항상 공개",
+                "hint": "모든 플레이어가 다른 플레이어의 추적 능력치, 툴팁 정보, 시스템 아이콘을 볼 수 있게 합니다."
+            },
+            "displayDescriptions": {
+                "name": "효과 설명 표시",
+                "hint": "툴팁에 활성 효과의 설명을 표시합니다.",
+                "choices": {
+                    "none": "표시 안 함",
+                    "owner": "소유자/관찰자에게만",
+                    "all": "모두에게"
+                }
+            },
+            "portraitImage": {
+                "name": "초상화 이미지",
+                "hint": "초상화로 행위자(액터) 이미지를 쓸지, 토큰 이미지를 쓸지 정합니다.",
+                "choices": {
+                    "actor": "행위자(액터)",
+                    "token": "토큰"
+                }
+            },
+            "portraitImageBackground": {
+                "name": "초상화 배경",
+                "hint": "초상화가 투명하거나 공간을 다 채우지 못할 때 뒤로 보일 배경 이미지입니다."
+            },
+            "showSystemIcons": {
+                "name": "시스템 아이콘 표시",
+                "hint": "추적 자원 아래, 툴팁, 또는 둘 다에 시스템 아이콘을 표시합니다. 시스템별 구현이 필요하므로 일부 시스템에서만 동작합니다.",
+                "choices": {
+                    "none": "표시 안 함",
+                    "tooltip": "툴팁에만",
+                    "resource": "초상화에만",
+                    "both": "둘 다"
+                }
+            },
+            "hideConflictingUIs": {
+                "name": "충돌 UI 자동 숨김",
+                "hint": "전투 추적기 도크가 표시될 때, 화면 상단에 도킹된 다른 UI를 자동으로 숨겨 화면 혼잡을 줄입니다."
+            },
+            "displayName": {
+                "name": "이름 표시 방식",
+                "hint": "툴팁에 전투원의 이름을 어떻게 표시할지 정합니다. '토큰 설정 기준'은 토큰 이름이 플레이어에게 보이는 경우에만 이름을 표시합니다.",
+                "choices": {
+                    "default": "항상 표시",
+                    "token": "토큰 설정 기준",
+                    "owner": "소유 권한 기준"
+                }
+            },
+            "hideFirstRound": {
+                "name": "첫 턴 전까지 숨기기",
+                "hint": "적 전투원을 첫 턴을 시작하기 전까지 숨깁니다. (기본 전투 추적기에서도 숨기려면 LibWrapper가 필요합니다.)"
+            },
+            "hideEnemyInitiative": {
+                "name": "적 선제 값 숨기기",
+                "hint": "툴팁과 초상화에서 적의 선제 값을 숨깁니다."
+            },
+            "attributesMenu": {
+                "name": "툴팁 능력치",
+                "label": "능력치 설정",
+                "hint": "툴팁에 표시할 사용자 정의 능력치를 설정합니다.",
+                "reset": "기본값으로 초기화",
+                "resetWarning": "정말로 능력치를 기본값으로 초기화하시겠습니까?",
+                "form": {
+                    "attr": {
+                        "name": "능력치 경로",
+                        "choose": "능력치 선택"
+                    },
+                    "icon": {
+                        "name": "아이콘"
+                    },
+                    "units": {
+                        "name": "단위 라벨"
+                    },
+                    "save": "저장하고 닫기",
+                    "add": "능력치 추가",
+                    "reset": "기본값으로 초기화",
+                    "notes": "능력치 경로를 비워두면 해당 항목이 제거됩니다."
+                }
+            },
+            "resource": {
+                "name": "보조 자원",
+                "hint": "보조 자원 막대입니다. 보통 전투 설정에서 지정합니다. 이 옵션은 일부 시스템이나 숙련 사용자가 직접 조정할 수 있도록 제공됩니다."
+            },
+            "portraitResource": {
+                "name": "초상화 자원",
+                "hint": "초상화 이미지 위에 오버레이로 표시되는 자원 막대입니다. 보통 전투 설정에서 지정합니다. 이 옵션은 일부 시스템이나 숙련 사용자가 직접 조정할 수 있도록 제공됩니다."
+            }
+        },
+        "hotkeys": {
+            "combatPrev": {
+                "name": "이전 턴"
+            },
+            "combatNext": {
+                "name": "다음 턴"
+            }
+        },
+        "add-event": {
+            "title": "이벤트 추가",
+            "duration": "이벤트 지속 시간 (라운드)",
+            "error": "오류: 이벤트의 이름, 이미지, 선제 값을 모두 입력해야 합니다.",
+            "expired": "이벤트 %n이(가) 종료되었습니다."
+        },
+        "deleteEffectTitle": "효과 제거",
+        "deleteEffectContent": "정말로 다음 효과를 제거하시겠습니까? ",
+
+        "none": "없음",
+        "ko": {
+            "descriptions": {
+                "level": "레벨",
+                "creature": "크리쳐",
+                "character": "캐릭터",
+                "playerCharacter": "플레이어 캐릭터",
+                "nonPlayerCharacter": "NPC",
+                "npc": "NPC",
+                "vehicle": "탈것",
+                "ship": "선박",
+                "drone": "드론",
+                "mech": "메크",
+                "companion": "동료",
+                "community": "공동체",
+                "marker": "표지",
+                "faction": "세력",
+                "monster": "몬스터",
+                "loot": "전리품",
+                "merchant": "상인",
+                "hitDice": "히트 다이스"
+            }
+        },
+        "welcome": {
+            "title": "전투 추적기 도크 (한국어)",
+            "byAuthor": "원작: theripper93",
+            "intro": "<strong>{title} 사용이 처음이라면 <a href=\"{wiki}\">위키</a>에서 빠른 시작 안내와 자료를 확인할 수 있습니다.</strong>",
+            "thanks": "지속적인 업데이트와 개발을 후원해 주신 모든 <a href=\"https://www.patreon.com/theripper93\">패트론</a>에게 감사드립니다. 후원 시 <strong>30개 이상의 유료 모듈</strong> 사용 권한과 <strong>우선 지원</strong>이 제공됩니다.",
+            "exploreTitle": "모든 자료와 모듈 둘러보기:",
+            "linkModules": "theripper93의 모든 무료/유료 모듈 보기",
+            "linkWiki": "{title} 위키",
+            "linkPatreon": "패트론 후원",
+            "linkDiscord": "디스코드 채널",
+            "koNote": "이 한국어 미러는 sepi-toolbox에서 관리됩니다."
+        },
+        "formBuilder": {
+            "configure": "설정",
+            "configurationMenu": "설정 메뉴",
+            "configureHint": "모듈 설정을 구성합니다",
+            "confirm": "확인"
+        },
+        "tooltips": {
+            "alpha": "투명도"
+        }
+    }
+}

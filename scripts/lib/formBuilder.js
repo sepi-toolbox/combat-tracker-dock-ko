@@ -69,9 +69,9 @@ export class FormBuilder {
         defaultValue ??= {};
         key ??= "settings";
         icon ??= "fas fa-cogs";
-        label ??= "Configure";
-        name ??= "Configuration Menu";
-        hint ??= "Configure the module settings";
+        label ??= "설정";
+        name ??= "설정 메뉴";
+        hint ??= "모듈 설정을 구성합니다";
 
         const menuOptions = {
             settingsMenu: {
@@ -161,7 +161,7 @@ export class FormBuilder {
         return this;
     }
 
-    submitButton({ enabled = true, label = "Confirm", icon = "fa-solid fa-check" } = {}) {
+    submitButton({ enabled = true, label = "확인", icon = "fa-solid fa-check" } = {}) {
         const submitButton = {
             type: "submit",
             action: "submit",
